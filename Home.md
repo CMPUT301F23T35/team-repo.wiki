@@ -1,10 +1,10 @@
 # Team Members:
-kestacio kyleestacio
-zhuofan3 ZhuofanSun
-yurong3 User20220908
-rafaello raf-pas
-maanitpr MaanitPratap
-aarav2  AaravSingh2
+* Rafael Pasion -> raf-pas
+* Kyle Estacio -> kyleestacio
+* Zhuofan Sun -> ZhuofanSun
+* Yurong Chen -> User20220908
+* Maanit Pratap Singh -> MaanitPratap
+* Aarav Singh -> AaravSingh2
 
 # Project Description
 You are to design and implement a simple, attractive, and easy-to-use Android application to satisfy the follow goals. Your design must be flexible enough to allow future developers to extend or migrate it.
@@ -20,3 +20,7 @@ To assist in making a household inventory (for purposes like insurance), we want
 
 [Storyboard](https://github.com/CMPUT301F23T35/team-repo/assets/94569012/f2c6d9f3-a7b1-4386-b4d3-53907dc364f4)
 ![Storyboard 1](https://github.com/CMPUT301F23T35/team-repo/assets/94569012/f2c6d9f3-a7b1-4386-b4d3-53907dc364f4)
+
+Project Backlog is under the Projects tab: 
+![Project Backlog](https://github.com/CMPUT301F23T35/team-repo/assets/94569012/adfd1eee-b1dd-4665-b4a8-3bd7d9072d88)
+
