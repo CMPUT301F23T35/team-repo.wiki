@@ -1,10 +1,22 @@
-Welcome to the team-repo wiki!
+# Team Members:
+kestacio kyleestacio
+zhuofan3 ZhuofanSun
+yurong3 User20220908
+rafaello raf-pas
+maanitpr MaanitPratap
+aarav2  AaravSingh2
 
-CRC Cards:
+# Project Description
+You are to design and implement a simple, attractive, and easy-to-use Android application to satisfy the follow goals. Your design must be flexible enough to allow future developers to extend or migrate it.
+
+To assist in making a household inventory (for purposes like insurance), we want a mobile application that allows one to efficiently record and manage the items that they own, and store this information.
+
+# Preparation (Part 2)
+[CRC Card](https://github.com/CMPUT301F23T35/team-repo/assets/94569012/30165d97-0728-444c-9508-351f958b08c8)
 ![CRCcards](https://github.com/CMPUT301F23T35/team-repo/assets/94569012/30165d97-0728-444c-9508-351f958b08c8)
 
-UI Mockup 1:
+[UI Mockup Design](https://github.com/CMPUT301F23T35/team-repo/assets/94569012/c0c3e875-6ceb-428d-be4b-11c2b5af772f)
 ![UI Mockup 1](https://github.com/CMPUT301F23T35/team-repo/assets/94569012/c0c3e875-6ceb-428d-be4b-11c2b5af772f)
 
-Storyboard 1:
+[Storyboard](https://github.com/CMPUT301F23T35/team-repo/assets/94569012/f2c6d9f3-a7b1-4386-b4d3-53907dc364f4)
 ![Storyboard 1](https://github.com/CMPUT301F23T35/team-repo/assets/94569012/f2c6d9f3-a7b1-4386-b4d3-53907dc364f4)
