@@ -12,7 +12,7 @@ You are to design and implement a simple, attractive, and easy-to-use Android ap
 To assist in making a household inventory (for purposes like insurance), we want a mobile application that allows one to efficiently record and manage the items that they own, and store this information.
 
 # Preparation (Part 2)
-[CRC Card](https://github.com/CMPUT301F23T35/team-repo/assets/94569012/30165d97-0728-444c-9508-351f958b08c8)
+[CRC Cards](https://github.com/CMPUT301F23T35/team-repo/assets/94569012/30165d97-0728-444c-9508-351f958b08c8)
 ![CRCcards](https://github.com/CMPUT301F23T35/team-repo/assets/94569012/30165d97-0728-444c-9508-351f958b08c8)
 
 [UI Mockup Design](https://github.com/CMPUT301F23T35/team-repo/assets/94569012/c0c3e875-6ceb-428d-be4b-11c2b5af772f)
