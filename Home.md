@@ -28,5 +28,7 @@ Project Backlog is under the Projects tab:
 [Oct. 31, 2023 - T35 Meeting Notes .pdf](https://github.com/CMPUT301F23T35/team-repo/files/13289971/Oct.31.2023.-.T35.Meeting.Notes.pdf)
 
 # Half-Way Checkpoint
-[UML class diagram](https://github.com/CMPUT301F23T35/team-repo/blob/main/doc/UML%20Diagram%20(Halfway%20Checkpoint).png)
+[TA Feedback (Half-Way Checkpoint)](https://github.com/CMPUT301F23T35/team-repo/files/13289971/Oct.31.2023.-.T35.Meeting.Notes.pdf)
+
+[UML class diagram (Half-Way Checkpoint)](https://github.com/CMPUT301F23T35/team-repo/blob/main/doc/UML%20Diagram%20(Halfway%20Checkpoint).png)
 ![UML class diagram](https://github.com/CMPUT301F23T35/team-repo/blob/main/doc/UML%20Diagram%20(Halfway%20Checkpoint).png)
