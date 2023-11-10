@@ -15,8 +15,11 @@ To assist in making a household inventory (for purposes like insurance), we want
 [UML class diagram (Half-Way Checkpoint)](https://github.com/CMPUT301F23T35/team-repo/blob/main/doc/UML%20Diagram%20(Halfway%20Checkpoint).png)
 ![UML class diagram](https://github.com/CMPUT301F23T35/team-repo/blob/main/doc/UML%20Diagram%20(Halfway%20Checkpoint).png)
 
-[UI Mockup 2 - Halfway Point](https://github.com/CMPUT301F23T35/team-repo/blob/main/doc/UI%20Mockup%202%20-%20Halfway%20Point.pdf)
+[UI Mockup 2 - Halfway Point](https://github.com/CMPUT301F23T35/team-repo/blob/main/doc/UI%20Mockup%202%20-%20Halfway%20Point.png)
+![UI Mockup 2 - Halfway Point](https://github.com/CMPUT301F23T35/team-repo/assets/94569012/f8bcd132-2d43-45c8-bf50-cd13c08135a5)
 
+[Storyboard 2 - Halfway Point](https://github.com/CMPUT301F23T35/team-repo/blob/main/doc/Storyboard%202%20-%20Halfway%20Point.png)
+![Storyboard 2 - Halfway Point](https://github.com/CMPUT301F23T35/team-repo/assets/94569012/28bc0659-fef2-46bf-ab04-22aef19bf3a2)
 
 * [Oct. 31, 2023 - Meeting Notes - CMPUT301F23T35.pdf](https://github.com/CMPUT301F23T35/team-repo/files/13321089/Oct.31.2023.-.Meeting.Notes.-.CMPUT301F23T35.pdf)
 * [Nov. 7, 2023 - Meeting Notes - CMPUT301F23T35.pdf](https://github.com/CMPUT301F23T35/team-repo/files/13321091/Nov.7.2023.-.Meeting.Notes.-.CMPUT301F23T35.pdf)
