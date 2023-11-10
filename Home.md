@@ -24,11 +24,9 @@ To assist in making a household inventory (for purposes like insurance), we want
 Project Backlog is under the Projects tab: 
 ![Project Backlog](https://github.com/CMPUT301F23T35/team-repo/assets/94569012/adfd1eee-b1dd-4665-b4a8-3bd7d9072d88)
 
-# Meeting notes
-[Oct. 31, 2023 - T35 Meeting Notes .pdf](https://github.com/CMPUT301F23T35/team-repo/files/13289971/Oct.31.2023.-.T35.Meeting.Notes.pdf)
 
 # Half-Way Checkpoint
-[TA Feedback (Half-Way Checkpoint)](https://github.com/CMPUT301F23T35/team-repo/files/13289971/Oct.31.2023.-.T35.Meeting.Notes.pdf)
+[Meeting Notes/TA Feedback (Half-Way Checkpoint)](https://github.com/CMPUT301F23T35/team-repo/files/13289971/Oct.31.2023.-.T35.Meeting.Notes.pdf)
 
 [UML class diagram (Half-Way Checkpoint)](https://github.com/CMPUT301F23T35/team-repo/blob/main/doc/UML%20Diagram%20(Halfway%20Checkpoint).png)
 ![UML class diagram](https://github.com/CMPUT301F23T35/team-repo/blob/main/doc/UML%20Diagram%20(Halfway%20Checkpoint).png)
