@@ -23,6 +23,8 @@ To assist in making a household inventory (for purposes like insurance), we want
 
 * [Oct. 31, 2023 - Meeting Notes - CMPUT301F23T35.pdf](https://github.com/CMPUT301F23T35/team-repo/files/13321089/Oct.31.2023.-.Meeting.Notes.-.CMPUT301F23T35.pdf)
 * [Nov. 7, 2023 - Meeting Notes - CMPUT301F23T35.pdf](https://github.com/CMPUT301F23T35/team-repo/files/13321091/Nov.7.2023.-.Meeting.Notes.-.CMPUT301F23T35.pdf)
+* [Nov. 21, 2023 - Meeting Notes - CMPUT301F23T35.pdf](https://github.com/CMPUT301F23T35/team-repo/files/13493866/Nov.21.2023.-.Meeting.Notes.-.CMPUT301F23T35.pdf)
+
 
 
 
