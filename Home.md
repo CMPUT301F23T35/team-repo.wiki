@@ -22,10 +22,10 @@ To assist in making a household inventory (for purposes like insurance), we want
 ![Final Storyboard Sequence](https://github.com/CMPUT301F23T35/team-repo/blob/main/doc/Final%20Storyboard%20Sequence.png)
 
 # Meeting Notes
-* [Oct. 31, 2023 - Meeting Notes - CMPUT301F23T35.pdf](https://github.com/CMPUT301F23T35/team-repo/files/13321089/Oct.31.2023.-.Meeting.Notes.-.CMPUT301F23T35.pdf)
-* [Nov. 7, 2023 - Meeting Notes - CMPUT301F23T35.pdf](https://github.com/CMPUT301F23T35/team-repo/files/13321091/Nov.7.2023.-.Meeting.Notes.-.CMPUT301F23T35.pdf)
+* [Nov. 27, 2023 - Meeting Notes - CMPUT301F23T35.pdf](https://github.com/CMPUT301F23T35/team-repo/files/13551496/Nov.27.2023.-.Meeting.Notes.-.CMPUT301F23T35.pdf)
 * [Nov. 21, 2023 - Meeting Notes - CMPUT301F23T35.pdf](https://github.com/CMPUT301F23T35/team-repo/files/13493866/Nov.21.2023.-.Meeting.Notes.-.CMPUT301F23T35.pdf)
-
+* [Nov. 7, 2023 - Meeting Notes - CMPUT301F23T35.pdf](https://github.com/CMPUT301F23T35/team-repo/files/13321091/Nov.7.2023.-.Meeting.Notes.-.CMPUT301F23T35.pdf)
+* [Oct. 31, 2023 - Meeting Notes - CMPUT301F23T35.pdf](https://github.com/CMPUT301F23T35/team-repo/files/13321089/Oct.31.2023.-.Meeting.Notes.-.CMPUT301F23T35.pdf)
 
 # Half-Way Checkpoint (Part 3)
 [UML class diagram (Half-Way Checkpoint)](https://github.com/CMPUT301F23T35/team-repo/blob/main/doc/UML%20Diagram%20(Halfway%20Checkpoint).png)
