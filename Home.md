@@ -11,6 +11,10 @@ You are to design and implement a simple, attractive, and easy-to-use Android ap
 
 To assist in making a household inventory (for purposes like insurance), we want a mobile application that allows one to efficiently record and manage the items that they own, and store this information.
 
+# Final Checkpoint (Part 4)
+[UML class diagram (Final Checkpoint)](https://github.com/CMPUT301F23T35/team-repo/blob/main/doc/UML%20Diagram%20(Final%20Checkpoint).png)
+![UML class diagram](https://github.com/CMPUT301F23T35/team-repo/blob/main/doc/UML%20Diagram%20(Final%20Checkpoint).png)
+
 # Half-Way Checkpoint (Part 3)
 [UML class diagram (Half-Way Checkpoint)](https://github.com/CMPUT301F23T35/team-repo/blob/main/doc/UML%20Diagram%20(Halfway%20Checkpoint).png)
 ![UML class diagram](https://github.com/CMPUT301F23T35/team-repo/blob/main/doc/UML%20Diagram%20(Halfway%20Checkpoint).png)
