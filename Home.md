@@ -35,6 +35,6 @@ To assist in making a household inventory (for purposes like insurance), we want
 
 [Storyboard](https://github.com/CMPUT301F23T35/team-repo/assets/94569012/f2c6d9f3-a7b1-4386-b4d3-53907dc364f4)
 
-[project backlog] (https://github.com/orgs/CMPUT301F23T35/projects/3)
+[project backlog](https://github.com/orgs/CMPUT301F23T35/projects/3)
 
 
